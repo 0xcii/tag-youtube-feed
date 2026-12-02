@@ -83,6 +83,16 @@
       "siteUrl": "https://www.youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=aFfeYlz90vw",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=aFfeYlz90vw",
+          "publishedOn": "2026-12-01T14:19:22.000Z",
+          "wordCount": null,
+          "title": "Cybersecurity for Back End Developers – Full Course",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=rCx4SCd4N-s",
           "author": null,
           "description": "",
@@ -151,6 +161,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIEvlRpHBVFthrF6pZzBEXw",
       "siteUrl": "https://www.youtube.com/channel/UCIEvlRpHBVFthrF6pZzBEXw",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=r0V8w9ffdWo",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=r0V8w9ffdWo",
+          "publishedOn": "2026-12-01T14:00:23.000Z",
+          "wordCount": null,
+          "title": "Crypto: I will NEVER be shaken out",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=VZHiGZStvgo",
           "author": null,
@@ -289,16 +309,6 @@
           "publishedOn": "2026-11-06T14:00:31.000Z",
           "wordCount": null,
           "title": "Crypto: Starting to Panic",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=6e8Ku_KeDzs",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=6e8Ku_KeDzs",
-          "publishedOn": "2026-11-04T14:00:29.000Z",
-          "wordCount": null,
-          "title": "How to TRADE on Apex Exchange (Apex Crypto Perps DeX)",
           "imageUrl": null
         }
       ]

@@ -6,6 +6,16 @@
       "siteUrl": "https://www.youtube.com/channel/UCDrmDcLjnmIQk-xtNuJ42Sw",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=-nNAMHwmeLQ",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=-nNAMHwmeLQ",
+          "publishedOn": "2026-12-02T07:10:42.000Z",
+          "wordCount": null,
+          "title": "Telegram 中文搜索指南： Telegram 怎么搜索宝藏资源？极搜关停了，还能用什么搜？海量付费资源免费找到！",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=_Jwk-9Z2Fck",
           "author": null,
           "description": "",
@@ -131,16 +141,6 @@
           "wordCount": null,
           "title": "Godot 4 Roguelike Course – Build a Complete Top-Down Action Game",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=lR931Iz8Z6U",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=lR931Iz8Z6U",
-          "publishedOn": "2026-11-03T12:52:54.000Z",
-          "wordCount": null,
-          "title": "Vector Databases Full Course for Beginners – Embeddings, Similarity Search & ChromaDB",
-          "imageUrl": null
         }
       ]
     },
@@ -161,6 +161,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIEvlRpHBVFthrF6pZzBEXw",
       "siteUrl": "https://www.youtube.com/channel/UCIEvlRpHBVFthrF6pZzBEXw",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=9AuohbzL-TA",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=9AuohbzL-TA",
+          "publishedOn": "2026-12-02T14:00:03.000Z",
+          "wordCount": null,
+          "title": "Williams Fractal Indicator Tutorial for Absolute Beginners",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=r0V8w9ffdWo",
           "author": null,
@@ -300,16 +310,6 @@
           "wordCount": null,
           "title": "Kraken Dual Investment Tutorial (Easy Guide)",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=eBjb3TiazJ8",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=eBjb3TiazJ8",
-          "publishedOn": "2026-11-06T14:00:31.000Z",
-          "wordCount": null,
-          "title": "Crypto: Starting to Panic",
-          "imageUrl": null
         }
       ]
     },
@@ -324,16 +324,6 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCY0xL8V6NzzFcwzHCgB8orQ",
       "siteUrl": "https://www.youtube.com/channel/UCY0xL8V6NzzFcwzHCgB8orQ",
       "articles": [
-        {
-          "id": "https://www.youtube.com/watch?v=ojVrwXsnyRI",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=ojVrwXsnyRI",
-          "publishedOn": "2026-11-27T16:00:37.000Z",
-          "wordCount": null,
-          "title": "Urgent message to everyone in crypto",
-          "imageUrl": null
-        },
         {
           "id": "https://www.youtube.com/watch?v=oyaslee6MvE",
           "author": null,

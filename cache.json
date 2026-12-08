@@ -152,6 +152,16 @@
       "siteUrl": "https://www.youtube.com/channel/UCIEvlRpHBVFthrF6pZzBEXw",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=RV39drLy8MY",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=RV39drLy8MY",
+          "publishedOn": "2026-12-08T14:00:06.000Z",
+          "wordCount": null,
+          "title": "CRYPTO: UGENT UPDATE",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=9pjaRl7f1Hw",
           "author": null,
           "description": "",
@@ -289,16 +299,6 @@
           "publishedOn": "2026-11-13T14:00:36.000Z",
           "wordCount": null,
           "title": "Crypto: We Have a PROBLEM",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=vwed56oCEYE",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=vwed56oCEYE",
-          "publishedOn": "2026-11-11T14:00:23.000Z",
-          "wordCount": null,
-          "title": "Crypto.com: How to Sell Crypto to Cash",
           "imageUrl": null
         }
       ]

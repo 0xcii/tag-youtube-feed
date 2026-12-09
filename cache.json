@@ -1,10 +1,340 @@
 {
   "sources": [
     {
+      "title": "链求君",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDrmDcLjnmIQk-xtNuJ42Sw",
+      "siteUrl": "https://www.youtube.com/channel/UCDrmDcLjnmIQk-xtNuJ42Sw",
+      "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=-nNAMHwmeLQ",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=-nNAMHwmeLQ",
+          "publishedOn": "2026-12-02T07:10:42.000Z",
+          "wordCount": null,
+          "title": "Telegram 中文搜索指南： Telegram 怎么搜索宝藏资源？极搜关停了，还能用什么搜？海量付费资源免费找到！",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=_Jwk-9Z2Fck",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=_Jwk-9Z2Fck",
+          "publishedOn": "2026-11-27T15:42:49.000Z",
+          "wordCount": null,
+          "title": "破甲 DeepSeek 随便用：Venice AI 如何通过双代币模型无限量使用 Claude ？",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=-CMB2w3WrNk",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=-CMB2w3WrNk",
+          "publishedOn": "2026-11-24T07:16:36.000Z",
+          "wordCount": null,
+          "title": "GTA 6 会成为下一个元宇宙吗？用《GTA 6》+ AI 每月赚取 1 万美元的 5 种“最懒”方法 ！",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=bzUTclGcqkQ",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=bzUTclGcqkQ",
+          "publishedOn": "2026-11-18T09:11:01.000Z",
+          "wordCount": null,
+          "title": "Ondo × Arcus 双边套利， 震荡市别只会追涨杀跌：资金费率套利 + 平台激励的完整实操",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=UITy2wrimcI",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=UITy2wrimcI",
+          "publishedOn": "2026-11-13T03:59:14.000Z",
+          "wordCount": null,
+          "title": "黑U如何触发交易所风控？看懂资金来源、地址标签与冻结机制。加密资产被盗后还能追回吗？ 链上洗钱肆无忌惮",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=_sdTYhvxRIg",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=_sdTYhvxRIg",
+          "publishedOn": "2026-11-11T03:15:02.000Z",
+          "wordCount": null,
+          "title": "链上混币器实战教程： 链上交易公开，为什么追查资金仍然困难？从钱包地址到真实身份。 币安 63 亿美元事件后，链上资金还能追踪吗？看懂钱包地址与资金流向",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "title": "freeCodeCamp.org",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8butISFwT-Wl7EV0hUK0BQ",
+      "siteUrl": "https://www.youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ",
+      "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=mIIqpQvEkH8",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=mIIqpQvEkH8",
+          "publishedOn": "2026-12-09T17:29:20.000Z",
+          "wordCount": null,
+          "title": "Build AI Agents From Scratch with JavaScript – Full Course",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=DGDjlGCrHB0",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=DGDjlGCrHB0",
+          "publishedOn": "2026-12-04T15:25:01.000Z",
+          "wordCount": null,
+          "title": "Build iOS & Android Apps Using Parallel AI Agents",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=5tigibIvyFo",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=5tigibIvyFo",
+          "publishedOn": "2026-12-03T13:42:36.000Z",
+          "wordCount": null,
+          "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=aFfeYlz90vw",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=aFfeYlz90vw",
+          "publishedOn": "2026-12-01T14:19:22.000Z",
+          "wordCount": null,
+          "title": "Cybersecurity for Back End Developers – Full Course",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=rCx4SCd4N-s",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=rCx4SCd4N-s",
+          "publishedOn": "2026-11-24T15:35:26.000Z",
+          "wordCount": null,
+          "title": "Microsoft Azure AI Fundamentals (AI-901) Certification Course",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=ybe6EGe_wjo",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=ybe6EGe_wjo",
+          "publishedOn": "2026-11-18T12:37:46.000Z",
+          "wordCount": null,
+          "title": "Learn Data Structures and Algorithms in Python with Visualizations",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=ajfQWhGQGLE",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=ajfQWhGQGLE",
+          "publishedOn": "2026-11-10T12:00:39.000Z",
+          "wordCount": null,
+          "title": "Codex & AI Coding Agents - Learn Agentic Coding",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
       "title": "Nader Dabit",
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7mca3O0DmdSG2Cr80sOD7g",
       "siteUrl": "https://www.youtube.com/channel/UC7mca3O0DmdSG2Cr80sOD7g",
       "articles": []
+    },
+    {
+      "title": "Chico Crypto",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHop-jpf-huVT1IYw79ymPw",
+      "siteUrl": "https://www.youtube.com/channel/UCHop-jpf-huVT1IYw79ymPw",
+      "articles": []
+    },
+    {
+      "title": "MoneyZG",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIEvlRpHBVFthrF6pZzBEXw",
+      "siteUrl": "https://www.youtube.com/channel/UCIEvlRpHBVFthrF6pZzBEXw",
+      "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=SdWHq4Mc6ds",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=SdWHq4Mc6ds",
+          "publishedOn": "2026-12-09T14:00:00.000Z",
+          "wordCount": null,
+          "title": "TradingView Limit, Stop Loss & Take Profit Orders (Easy & Simple Tutorial)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=RV39drLy8MY",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=RV39drLy8MY",
+          "publishedOn": "2026-12-08T14:00:06.000Z",
+          "wordCount": null,
+          "title": "CRYPTO: UGENT UPDATE",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=9pjaRl7f1Hw",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=9pjaRl7f1Hw",
+          "publishedOn": "2026-12-07T14:00:24.000Z",
+          "wordCount": null,
+          "title": "How to Travel Cross Border with Crypto SAFELY",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=ONiwGdv_XPQ",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=ONiwGdv_XPQ",
+          "publishedOn": "2026-12-04T14:00:01.000Z",
+          "wordCount": null,
+          "title": "Crypto Emergency: WTF Should We Do??",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=9AuohbzL-TA",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=9AuohbzL-TA",
+          "publishedOn": "2026-12-02T14:00:03.000Z",
+          "wordCount": null,
+          "title": "Williams Fractal Indicator Tutorial for Absolute Beginners",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=r0V8w9ffdWo",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=r0V8w9ffdWo",
+          "publishedOn": "2026-12-01T14:00:23.000Z",
+          "wordCount": null,
+          "title": "Crypto: I will NEVER be shaken out",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=VZHiGZStvgo",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=VZHiGZStvgo",
+          "publishedOn": "2026-11-30T14:00:29.000Z",
+          "wordCount": null,
+          "title": "Best Crypto Tax Tools for 2026/7 (Tax Reporting)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=CBVV9ikpKDg",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=CBVV9ikpKDg",
+          "publishedOn": "2026-11-27T14:00:32.000Z",
+          "wordCount": null,
+          "title": "Crypto: Completely Washed Out",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=LJQKfLki_Bo",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=LJQKfLki_Bo",
+          "publishedOn": "2026-11-25T14:00:32.000Z",
+          "wordCount": null,
+          "title": "How to Use Fibonacci Extensions Tool (Easy Guide)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=8zlhvJp_2HI",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=8zlhvJp_2HI",
+          "publishedOn": "2026-11-24T14:00:18.000Z",
+          "wordCount": null,
+          "title": "Crypto: Just Hopeless",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=FMRmrCMXXzI",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=FMRmrCMXXzI",
+          "publishedOn": "2026-11-23T14:00:06.000Z",
+          "wordCount": null,
+          "title": "Wise Business Tutorial (How to Setup & Use Wise Business)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=0iTmIYc_kEo",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=0iTmIYc_kEo",
+          "publishedOn": "2026-11-20T14:00:25.000Z",
+          "wordCount": null,
+          "title": "Crypto: Just Awful",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=yEbgMXiSpg0",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=yEbgMXiSpg0",
+          "publishedOn": "2026-11-18T14:00:16.000Z",
+          "wordCount": null,
+          "title": "How to TRADE on Kraken Pro (Spot, Margin & Futures Tutorial)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=LTJVleoQ1p4",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=LTJVleoQ1p4",
+          "publishedOn": "2026-11-17T14:00:34.000Z",
+          "wordCount": null,
+          "title": "Crypto: Absolutely Huge Selling",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=BFaDjomv6zs",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=BFaDjomv6zs",
+          "publishedOn": "2026-11-16T14:00:22.000Z",
+          "wordCount": null,
+          "title": "Hyperliquid vs Aster: Best Crypto Exchange?",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "title": "EatTheBlocks",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZM8XQjNOyG2ElPpEUtNasA",
+      "siteUrl": "https://www.youtube.com/channel/UCZM8XQjNOyG2ElPpEUtNasA",
+      "articles": []
+    },
+    {
+      "title": "Dapp University",
+      "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCY0xL8V6NzzFcwzHCgB8orQ",
+      "siteUrl": "https://www.youtube.com/channel/UCY0xL8V6NzzFcwzHCgB8orQ",
+      "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=oyaslee6MvE",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=oyaslee6MvE",
+          "publishedOn": "2026-11-19T18:00:34.000Z",
+          "wordCount": null,
+          "title": "This new blockchain could be worth trillions",
+          "imageUrl": null
+        }
+      ]
     }
   ],
   "cliVersion": "1.15.1"

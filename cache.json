@@ -152,6 +152,16 @@
       "siteUrl": "https://www.youtube.com/channel/UCIEvlRpHBVFthrF6pZzBEXw",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=rPvLTrFgG_A",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=rPvLTrFgG_A",
+          "publishedOn": "2026-12-11T14:00:37.000Z",
+          "wordCount": null,
+          "title": "Crypto: It's Actually, Really Definitely Over This Time",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=SdWHq4Mc6ds",
           "author": null,
           "description": "",
@@ -289,16 +299,6 @@
           "publishedOn": "2026-11-17T14:00:34.000Z",
           "wordCount": null,
           "title": "Crypto: Absolutely Huge Selling",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=BFaDjomv6zs",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=BFaDjomv6zs",
-          "publishedOn": "2026-11-16T14:00:22.000Z",
-          "wordCount": null,
-          "title": "Hyperliquid vs Aster: Best Crypto Exchange?",
           "imageUrl": null
         }
       ]

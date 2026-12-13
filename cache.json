@@ -54,16 +54,6 @@
           "wordCount": null,
           "title": "Ondo × Arcus 双边套利， 震荡市别只会追涨杀跌：资金费率套利 + 平台激励的完整实操",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=UITy2wrimcI",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=UITy2wrimcI",
-          "publishedOn": "2026-11-13T03:59:14.000Z",
-          "wordCount": null,
-          "title": "黑U如何触发交易所风控？看懂资金来源、地址标签与冻结机制。加密资产被盗后还能追回吗？ 链上洗钱肆无忌惮",
-          "imageUrl": null
         }
       ]
     },
@@ -144,7 +134,18 @@
       "title": "Chico Crypto",
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHop-jpf-huVT1IYw79ymPw",
       "siteUrl": "https://www.youtube.com/channel/UCHop-jpf-huVT1IYw79ymPw",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=Ta7T-yENlPg",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=Ta7T-yENlPg",
+          "publishedOn": "2026-12-12T23:06:04.000Z",
+          "wordCount": null,
+          "title": "Chico Crypto is back at the bottom! Only up from here!!!",
+          "imageUrl": null
+        }
+      ]
     },
     {
       "title": "MoneyZG",

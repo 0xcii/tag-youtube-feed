@@ -6,6 +6,26 @@
       "siteUrl": "https://www.youtube.com/channel/UCDrmDcLjnmIQk-xtNuJ42Sw",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=HYs51RQBK1Y",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=HYs51RQBK1Y",
+          "publishedOn": "2026-12-15T16:00:07.000Z",
+          "wordCount": null,
+          "title": "同一个模型，换个工具差在哪？DeepSeek Harness 从入门到自动化",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.youtube.com/watch?v=4JkIeGcyQhM",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=4JkIeGcyQhM",
+          "publishedOn": "2026-12-15T04:58:58.000Z",
+          "wordCount": null,
+          "title": "AI 时代的 K 型分化：大部分人已成 AI NPC ！为什么无审查 AI 并不危险，反而很重要？我如何用 DeepSeek Harness 将 AI 模型上链 ！",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=ek8aK1p9LRk",
           "author": null,
           "description": "",
@@ -136,7 +156,7 @@
           "link": "https://www.youtube.com/watch?v=FnJq-R-mdww",
           "publishedOn": "2026-12-15T00:39:24.000Z",
           "wordCount": null,
-          "title": "I Asked 100 AI Agents to Build Their Own GTA 6 | How to Orchestrate 100+ Cloud VMs in Parallel",
+          "title": "I Asked 100 AI Agents to Build Their Own Version of GTA 6 | How to Orchestrate 100+ VMs in Parallel",
           "imageUrl": null
         }
       ]
@@ -173,6 +193,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIEvlRpHBVFthrF6pZzBEXw",
       "siteUrl": "https://www.youtube.com/channel/UCIEvlRpHBVFthrF6pZzBEXw",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=-keNOGkVN0o",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=-keNOGkVN0o",
+          "publishedOn": "2026-12-15T14:00:12.000Z",
+          "wordCount": null,
+          "title": "Crypto: Only Getting Worse",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=QnVcezFIM94",
           "author": null,
@@ -311,16 +341,6 @@
           "publishedOn": "2026-11-20T14:00:25.000Z",
           "wordCount": null,
           "title": "Crypto: Just Awful",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=yEbgMXiSpg0",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=yEbgMXiSpg0",
-          "publishedOn": "2026-11-18T14:00:16.000Z",
-          "wordCount": null,
-          "title": "How to TRADE on Kraken Pro (Spot, Margin & Futures Tutorial)",
           "imageUrl": null
         }
       ]

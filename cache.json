@@ -128,13 +128,34 @@
       "title": "Nader Dabit",
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7mca3O0DmdSG2Cr80sOD7g",
       "siteUrl": "https://www.youtube.com/channel/UC7mca3O0DmdSG2Cr80sOD7g",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=FnJq-R-mdww",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=FnJq-R-mdww",
+          "publishedOn": "2026-12-15T00:39:24.000Z",
+          "wordCount": null,
+          "title": "I Asked 100 AI Agents to Build Their Own GTA 6 | How to Orchestrate 100+ Cloud VMs in Parallel",
+          "imageUrl": null
+        }
+      ]
     },
     {
       "title": "Chico Crypto",
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHop-jpf-huVT1IYw79ymPw",
       "siteUrl": "https://www.youtube.com/channel/UCHop-jpf-huVT1IYw79ymPw",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=1jdg_o2Qa40",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=1jdg_o2Qa40",
+          "publishedOn": "2026-12-14T12:45:25.000Z",
+          "wordCount": null,
+          "title": "It's 2026 (BITCOIN AT 40K 😱) This is EXACTLY what you NEED--BITCOIN PLZ GO TO MOON",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=Ta7T-yENlPg",
           "author": null,
@@ -152,6 +173,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIEvlRpHBVFthrF6pZzBEXw",
       "siteUrl": "https://www.youtube.com/channel/UCIEvlRpHBVFthrF6pZzBEXw",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=QnVcezFIM94",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=QnVcezFIM94",
+          "publishedOn": "2026-12-14T14:00:06.000Z",
+          "wordCount": null,
+          "title": "Best Crypto Banks to Cash Out Crypto in 2027",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=rPvLTrFgG_A",
           "author": null,
@@ -290,16 +321,6 @@
           "publishedOn": "2026-11-18T14:00:16.000Z",
           "wordCount": null,
           "title": "How to TRADE on Kraken Pro (Spot, Margin & Futures Tutorial)",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=LTJVleoQ1p4",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=LTJVleoQ1p4",
-          "publishedOn": "2026-11-17T14:00:34.000Z",
-          "wordCount": null,
-          "title": "Crypto: Absolutely Huge Selling",
           "imageUrl": null
         }
       ]

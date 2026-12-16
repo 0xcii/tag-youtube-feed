@@ -83,6 +83,16 @@
       "siteUrl": "https://www.youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=paUPGVfRgb4",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=paUPGVfRgb4",
+          "publishedOn": "2026-12-16T15:54:39.000Z",
+          "wordCount": null,
+          "title": "What If AI Breaks RSA-2048 Encryption? – Post-Quantum Encryption Explained",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=mIIqpQvEkH8",
           "author": null,
           "description": "",
@@ -193,6 +203,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIEvlRpHBVFthrF6pZzBEXw",
       "siteUrl": "https://www.youtube.com/channel/UCIEvlRpHBVFthrF6pZzBEXw",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=1jLkLehRvWM",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=1jLkLehRvWM",
+          "publishedOn": "2026-12-16T14:00:27.000Z",
+          "wordCount": null,
+          "title": "Kraken Auto Earn Tutorial (Staking & Stablecoin Rewards)",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=-keNOGkVN0o",
           "author": null,
@@ -331,16 +351,6 @@
           "publishedOn": "2026-11-23T14:00:06.000Z",
           "wordCount": null,
           "title": "Wise Business Tutorial (How to Setup & Use Wise Business)",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=0iTmIYc_kEo",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=0iTmIYc_kEo",
-          "publishedOn": "2026-11-20T14:00:25.000Z",
-          "wordCount": null,
-          "title": "Crypto: Just Awful",
           "imageUrl": null
         }
       ]

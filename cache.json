@@ -89,7 +89,7 @@
           "link": "https://www.youtube.com/watch?v=paUPGVfRgb4",
           "publishedOn": "2026-12-16T15:54:39.000Z",
           "wordCount": null,
-          "title": "If AI Cracks RSA-2048, Here’s What Breaks First",
+          "title": "What if we actually crack RSA-2048 encryption? How screwed would we really be?",
           "imageUrl": null
         },
         {
@@ -366,6 +366,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCY0xL8V6NzzFcwzHCgB8orQ",
       "siteUrl": "https://www.youtube.com/channel/UCY0xL8V6NzzFcwzHCgB8orQ",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=l8dbHP32dHI",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=l8dbHP32dHI",
+          "publishedOn": "2026-12-17T18:00:02.000Z",
+          "wordCount": null,
+          "title": "The End of Crypto As We Know It?",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=oyaslee6MvE",
           "author": null,

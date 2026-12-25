@@ -204,6 +204,16 @@
       "siteUrl": "https://www.youtube.com/channel/UCIEvlRpHBVFthrF6pZzBEXw",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=6t7dauqIG8U",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=6t7dauqIG8U",
+          "publishedOn": "2026-12-25T14:00:25.000Z",
+          "wordCount": null,
+          "title": "Crypto Panic Is A Huge Mistake",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=3SM1lu4ClWk",
           "author": null,
           "description": "",
@@ -341,16 +351,6 @@
           "publishedOn": "2026-12-01T14:00:23.000Z",
           "wordCount": null,
           "title": "Crypto: I will NEVER be shaken out",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=VZHiGZStvgo",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=VZHiGZStvgo",
-          "publishedOn": "2026-11-30T14:00:29.000Z",
-          "wordCount": null,
-          "title": "Best Crypto Tax Tools for 2026/7 (Tax Reporting)",
           "imageUrl": null
         }
       ]

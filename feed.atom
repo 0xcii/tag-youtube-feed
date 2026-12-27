@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-27T03:02:55.621Z</id>
+    <id>urn:2026-12-27T10:46:02.721Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-27T03:02:55.621Z</updated>
+    <updated>2026-12-27T10:46:02.721Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
@@ -300,15 +300,6 @@
         <updated>2026-12-01T14:00:23.000Z</updated>
         <author>
             <name>MoneyZG</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[破甲 DeepSeek 随便用：Venice AI 如何通过双代币模型无限量使用 Claude ？]]></title>
-        <id>https://www.youtube.com/watch?v=_Jwk-9Z2Fck</id>
-        <link href="https://www.youtube.com/watch?v=_Jwk-9Z2Fck"/>
-        <updated>2026-11-27T15:42:49.000Z</updated>
-        <author>
-            <name>链求君</name>
         </author>
     </entry>
 </feed>

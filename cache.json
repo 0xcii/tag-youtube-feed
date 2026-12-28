@@ -6,6 +6,16 @@
       "siteUrl": "https://www.youtube.com/channel/UCDrmDcLjnmIQk-xtNuJ42Sw",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=xd21y1DuJMA",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=xd21y1DuJMA",
+          "publishedOn": "2026-12-28T13:59:02.000Z",
+          "wordCount": null,
+          "title": "GigaX 实操｜ 新币都涨了28倍，你才刷到？  AI发现新币＋一键闪电交易，手机打狗有多爽？",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=G6aS16lWTuc",
           "author": null,
           "description": "",
@@ -194,6 +204,16 @@
       "siteUrl": "https://www.youtube.com/channel/UCIEvlRpHBVFthrF6pZzBEXw",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=FrIcsoaIwz0",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=FrIcsoaIwz0",
+          "publishedOn": "2026-12-28T14:00:32.000Z",
+          "wordCount": null,
+          "title": "How to TRADE on Hyperliquid",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=6t7dauqIG8U",
           "author": null,
           "description": "",
@@ -331,16 +351,6 @@
           "publishedOn": "2026-12-02T14:00:03.000Z",
           "wordCount": null,
           "title": "Williams Fractal Indicator Tutorial for Absolute Beginners",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=r0V8w9ffdWo",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=r0V8w9ffdWo",
-          "publishedOn": "2026-12-01T14:00:23.000Z",
-          "wordCount": null,
-          "title": "Crypto: I will NEVER be shaken out",
           "imageUrl": null
         }
       ]

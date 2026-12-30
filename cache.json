@@ -204,6 +204,16 @@
       "siteUrl": "https://www.youtube.com/channel/UCIEvlRpHBVFthrF6pZzBEXw",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=p2ifcBO9CnU",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=p2ifcBO9CnU",
+          "publishedOn": "2026-12-30T14:00:36.000Z",
+          "wordCount": null,
+          "title": "How to Start Investing in 2027 (EASY Steps for Beginners)",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=XMzMl1Ww4tM",
           "author": null,
           "description": "",
@@ -341,16 +351,6 @@
           "publishedOn": "2026-12-07T14:00:24.000Z",
           "wordCount": null,
           "title": "How to Travel Cross Border with Crypto SAFELY",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=ONiwGdv_XPQ",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=ONiwGdv_XPQ",
-          "publishedOn": "2026-12-04T14:00:01.000Z",
-          "wordCount": null,
-          "title": "Crypto Emergency: WTF Should We Do??",
           "imageUrl": null
         }
       ]

@@ -1,10 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-30T12:22:38.121Z</id>
+    <id>urn:2026-12-30T19:57:31.763Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-30T12:22:38.121Z</updated>
+    <updated>2026-12-30T19:57:31.763Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[How to Start Investing in 2027 (EASY Steps for Beginners)]]></title>
+        <id>https://www.youtube.com/watch?v=p2ifcBO9CnU</id>
+        <link href="https://www.youtube.com/watch?v=p2ifcBO9CnU"/>
+        <updated>2026-12-30T14:00:36.000Z</updated>
+        <author>
+            <name>MoneyZG</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Tiny Youtube channels, big MRR]]></title>
         <id>https://www.youtube.com/watch?v=4oSlfLR3IM8</id>
@@ -291,15 +300,6 @@
         <updated>2026-12-04T15:25:01.000Z</updated>
         <author>
             <name>freeCodeCamp.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Crypto Emergency: WTF Should We Do??]]></title>
-        <id>https://www.youtube.com/watch?v=ONiwGdv_XPQ</id>
-        <link href="https://www.youtube.com/watch?v=ONiwGdv_XPQ"/>
-        <updated>2026-12-04T14:00:01.000Z</updated>
-        <author>
-            <name>MoneyZG</name>
         </author>
     </entry>
     <entry>
